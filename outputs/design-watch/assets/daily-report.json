@@ -1,180 +1,10 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T12:51:50.139Z",
-  "status": "needs-review",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T19:05:11.614Z",
+  "status": "no-change",
   "policy": "배너·썸네일·이벤트 이미지는 제외하고, UI 구조와 탐색 흐름 변화만 기록합니다.",
-  "summary": "확인할 UI 구조 변화 7건",
-  "records": [
-    {
-      "id": "2026-12-01-mteacher",
-      "siteId": "mteacher",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "엠티처 초등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 101 → 109 / 링크 수: 388 → 393",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/mteacher-full.png",
-        "previousFull": "",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "버튼 수: 101 → 109",
-        "링크 수: 388 → 393"
-      ]
-    },
-    {
-      "id": "2026-12-01-jihak",
-      "siteId": "jihak",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "티솔루션 초등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 상단 탐색 구조: 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 3일 소비자의 날(저학년) 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 → 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 5일 국제 자원봉사자의 날 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 / 주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 신중하게 골랐어요! | 특화자료실 | 이번 달 많이 찾은 자료 TOP3 | 신규 자료 NEW | 티솔루션 협업 자료 | NEW 초등 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 신중하게 골랐어요! | 특화자료실 | 이번 달 많이 찾은 자료 TOP3 | 신규 자료 NEW | 티솔루션 협업 자료 | NEW 초등 독서평설 / 링크 수: 159 → 162",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/jihak-full.png",
-        "previousFull": "./assets/evidence/2026-11-30/jihak-full.png",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "상단 탐색 구조: 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 3일 소비자의 날(저학년) 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 → 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 5일 국제 자원봉사자의 날 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영",
-        "주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 신중하게 골랐어요! | 특화자료실 | 이번 달 많이 찾은 자료 TOP3 | 신규 자료 NEW | 티솔루션 협업 자료 | NEW 초등 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 신중하게 골랐어요! | 특화자료실 | 이번 달 많이 찾은 자료 TOP3 | 신규 자료 NEW | 티솔루션 협업 자료 | NEW 초등 독서평설",
-        "링크 수: 159 → 162"
-      ]
-    },
-    {
-      "id": "2026-12-01-vivasam-secondary",
-      "siteId": "vivasam-secondary",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "중·고등 비바샘",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 상단 탐색 구조: 초등 중고등 연수원 비바클래스 비상교과서 전시관 AI 디지털 교육자료 지원센터 서비스 바로가기 로그인 회원가입 고객센터 비바샘 검색 11.30 제주해녀문화, 유네스코 인류무형문화유... 설정 로그인 후 내 교과 바로 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 → 초등 중고등 연수원 비바클래스 비상교과서 전시관 AI 디지털 교육자료 지원센터 서비스 바로가기 로그인 회원가입 고객센터 비바샘 검색 12.01 세계 에이즈의 날 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 / 링크 수: 587 → 584",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/vivasam-secondary-full.png",
-        "previousFull": "./assets/evidence/2026-11-30/vivasam-secondary-full.png",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "상단 탐색 구조: 초등 중고등 연수원 비바클래스 비상교과서 전시관 AI 디지털 교육자료 지원센터 서비스 바로가기 로그인 회원가입 고객센터 비바샘 검색 11.30 제주해녀문화, 유네스코 인류무형문화유... 설정 로그인 후 내 교과 바로 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 → 초등 중고등 연수원 비바클래스 비상교과서 전시관 AI 디지털 교육자료 지원센터 서비스 바로가기 로그인 회원가입 고객센터 비바샘 검색 12.01 세계 에이즈의 날 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터",
-        "링크 수: 587 → 584"
-      ]
-    },
-    {
-      "id": "2026-12-01-mteacher-middle",
-      "siteId": "mteacher-middle",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "엠티처 중등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 63 → 58 / 잔여 팝업/레이어 수: 1 → 0",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/mteacher-middle-full.png",
-        "previousFull": "",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "버튼 수: 63 → 58",
-        "잔여 팝업/레이어 수: 1 → 0"
-      ]
-    },
-    {
-      "id": "2026-12-01-mteacher-high",
-      "siteId": "mteacher-high",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "엠티처 고등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 62 → 57 / 잔여 팝업/레이어 수: 1 → 0",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/mteacher-high-full.png",
-        "previousFull": "",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "버튼 수: 62 → 57",
-        "잔여 팝업/레이어 수: 1 → 0"
-      ]
-    },
-    {
-      "id": "2026-12-01-jihak-middle",
-      "siteId": "jihak-middle",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "티솔루션 중등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 중학 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 중학 독서평설 | 이번 달 티솔 하이라이트! / 링크 수: 149 → 150",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/jihak-middle-full.png",
-        "previousFull": "",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 중학 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 중학 독서평설 | 이번 달 티솔 하이라이트!",
-        "링크 수: 149 → 150"
-      ]
-    },
-    {
-      "id": "2026-12-01-jihak-high",
-      "siteId": "jihak-high",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "티솔루션 고등",
-      "date": "2026-12-01",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 고등 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 고등 독서평설 | 이번 달 티솔 하이라이트! / 링크 수: 174 → 175",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-01/jihak-high-full.png",
-        "previousFull": "",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "주요 제목 구조: Quick Menu | Quick Menu | 공지사항 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 고등 독서평설 | 이번 달 티솔 하이라이트! → Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 내 교과서로 수업 준비를 더 빠르게 | 내 교과서 | 과목별 특화자료 | 교과 자료 | NEW 고등 독서평설 | 이번 달 티솔 하이라이트!",
-        "링크 수: 174 → 175"
-      ]
-    }
-  ],
+  "summary": "오늘 기록할 UI 구조 변경 없음",
+  "records": [],
   "failed": [
     {
       "siteId": "tsherpa",
@@ -191,11 +21,39 @@
       "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ele.tsherpa.co.kr/curri/E-curri_list.html?semester=1&grade=3&curri=\", waiting until \"domcontentloaded\"\n"
     },
     {
+      "siteId": "mteacher",
+      "pageId": "main",
+      "pageName": "메인",
+      "siteName": "엠티처 초등",
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://e.m-teacher.co.kr/pages/ele/Main.mrn\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "siteId": "vivasam-secondary",
+      "pageId": "main",
+      "pageName": "메인",
+      "siteName": "중·고등 비바샘",
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://v.vivasam.com/main.do\", waiting until \"domcontentloaded\"\n"
+    },
+    {
       "siteId": "tsherpa-secondary",
       "pageId": "main",
       "pageName": "메인",
       "siteName": "T셀파 중·고등",
       "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mh.tsherpa.co.kr/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "siteId": "mteacher-middle",
+      "pageId": "main",
+      "pageName": "메인",
+      "siteName": "엠티처 중등",
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://m.m-teacher.co.kr/pages/mid/Main.mrn\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "siteId": "mteacher-high",
+      "pageId": "main",
+      "pageName": "메인",
+      "siteName": "엠티처 고등",
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://h.m-teacher.co.kr/pages/high/Main.mrn\", waiting until \"domcontentloaded\"\n"
     }
   ]
 }
