@@ -7,7 +7,7 @@
     "ok": true,
     "cleanFile": "vivasam-full-clean.png",
     "legacyFile": "vivasam-full.png",
-    "currentFile": "evidence/2026-12-12/vivasam-full.png",
+    "currentFile": "evidence/2026-12-13/vivasam-full.png",
     "closed": [],
     "state": {
       "title": "초등 비바샘 - 선생님과 함께 만들어가는 즐거운 수업",
@@ -24,16 +24,10 @@
       "fixedElementCount": 3
     },
     "structure": {
-      "changed": true,
-      "reasons": [
-        "버튼 수: 37 → 36",
-        "링크 수: 304 → 300"
-      ]
+      "changed": false,
+      "reasons": []
     },
-    "evidence": {
-      "currentFull": "evidence/2026-12-12/vivasam-full.png",
-      "previousFull": ""
-    }
+    "evidence": null
   },
   {
     "id": "tsherpa",
@@ -61,7 +55,7 @@
     "ok": true,
     "cleanFile": "mteacher-full-clean.png",
     "legacyFile": "mteacher-full.png",
-    "currentFile": "evidence/2026-12-12/mteacher-full.png",
+    "currentFile": "evidence/2026-12-13/mteacher-full.png",
     "closed": [
       "닫기 button size-md type-white closePop"
     ],
@@ -75,15 +69,21 @@
       "visibleDialogs": 0,
       "navSignature": "Quick Menu 아이디 저장 로그인 회원가입 ID / PW 찾기 나의 즐겨찾기 스크랩 M드라이브 월간퀴즈 이벤트 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 나의 즐겨찾기 스크랩 M드라이브 | 월간퀴즈 이벤트 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 | 디지털 아날로그 파이 촛불 모래시계",
       "headingSignature": "아이엠티처 로그인 연동 종료 안내 | 애플 넘버스, 어떤 서비스일까요? | 애플 넘버스, 어떤 서비스일까요? | 애플 넘버스, 어떤 서비스일까요? | 애플 넘버스, 어떤 서비스일까요? | 애플 넘버스, 어떤 서비스일까요? | 엠티처 바로 접속 | 엠티처를 가장 빠르게 이용하는 방법 | 설치 방법 | 자주 찾는 질문 | 1:1 문의",
-      "buttonCount": 115,
-      "linkCount": 391,
+      "buttonCount": 110,
+      "linkCount": 390,
       "fixedElementCount": 2
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "버튼 수: 115 → 110",
+        "링크 수: 391 → 390"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-13/mteacher-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "jihak",
@@ -93,7 +93,7 @@
     "ok": true,
     "cleanFile": "jihak-full-clean.png",
     "legacyFile": "jihak-full.png",
-    "currentFile": "evidence/2026-12-12/jihak-full.png",
+    "currentFile": "evidence/2026-12-13/jihak-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -111,9 +111,7 @@
     },
     "structure": {
       "changed": false,
-      "reasons": [
-        "상단 탐색 구조: 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 10일 세계 인권의 날 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 → 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 12월 22일 동지 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영"
-      ]
+      "reasons": []
     },
     "evidence": null
   },
@@ -125,7 +123,7 @@
     "ok": true,
     "cleanFile": "vivasam-secondary-full-clean.png",
     "legacyFile": "vivasam-secondary-full.png",
-    "currentFile": "evidence/2026-12-12/vivasam-secondary-full.png",
+    "currentFile": "evidence/2026-12-13/vivasam-secondary-full.png",
     "closed": [
       "7일간 보지 않기"
     ],
@@ -140,13 +138,13 @@
       "navSignature": "설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 로그인 문제은행 비상교재 자료실 샘퀴즈 샘보드 온리원 추천강의 비상 전자도서관 내 교과서 내 자료 최근 본 자료 내 수업함 스마트 수업도구 판서 타이머 주목 시키기 홍보 배너",
       "headingSignature": "비바샘 | 한 해의 끝자락, 마지막 수업까지 함께 | 중학교 과학 선생님이 가장 많이 찾은 자료 주간 TOP5 | 선생님을 위한 추천 연수 | 공지사항 | 비바샘 설문조사 | 교사문화 프로그램 (후기) | 내 교과서 | 스마트 수업도구",
       "buttonCount": 26,
-      "linkCount": 205,
+      "linkCount": 202,
       "fixedElementCount": 3
     },
     "structure": {
       "changed": false,
       "reasons": [
-        "링크 수: 204 → 205"
+        "링크 수: 205 → 202"
       ]
     },
     "evidence": null
@@ -168,10 +166,8 @@
     "ok": true,
     "cleanFile": "mteacher-middle-full-clean.png",
     "legacyFile": "mteacher-middle-full.png",
-    "currentFile": "evidence/2026-12-12/mteacher-middle-full.png",
-    "closed": [
-      "닫기 button size-md type-white closePop"
-    ],
+    "currentFile": "evidence/2026-12-13/mteacher-middle-full.png",
+    "closed": [],
     "state": {
       "title": "엠티처 중학-미래엔교수활동플랫폼",
       "href": "https://m.m-teacher.co.kr/pages/mid/Main.mrn",
@@ -179,18 +175,24 @@
       "viewportHeight": 1080,
       "scrollWidth": 1920,
       "scrollHeight": 2161,
-      "visibleDialogs": 1,
+      "visibleDialogs": 0,
       "navSignature": "Quick Menu 아이디 저장 로그인 회원가입 ID / PW 찾기 나의 즐겨찾기 스크랩 M드라이브 월간퀴즈 이벤트 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 나의 즐겨찾기 스크랩 M드라이브 | 월간퀴즈 이벤트 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 | 디지털 아날로그 파이 촛불 모래시계",
       "headingSignature": "아이엠티처 로그인 연동 종료 안내 | 엠티처 바로 접속 | 엠티처를 가장 빠르게 이용하는 방법 | 설치 방법 | 내 교과서 | 자주 찾는 질문 | 1:1 문의 | 서비스 안내 | 전국 지사 안내 | 카카오톡 상담 | 전화문의",
-      "buttonCount": 63,
+      "buttonCount": 58,
       "linkCount": 160,
       "fixedElementCount": 2
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "버튼 수: 63 → 58",
+        "잔여 팝업/레이어 수: 1 → 0"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-13/mteacher-middle-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "mteacher-high",
@@ -200,10 +202,8 @@
     "ok": true,
     "cleanFile": "mteacher-high-full-clean.png",
     "legacyFile": "mteacher-high-full.png",
-    "currentFile": "evidence/2026-12-12/mteacher-high-full.png",
-    "closed": [
-      "닫기 button size-md type-white closePop"
-    ],
+    "currentFile": "evidence/2026-12-13/mteacher-high-full.png",
+    "closed": [],
     "state": {
       "title": "엠티처 고등-미래엔교수활동플랫폼",
       "href": "https://h.m-teacher.co.kr/pages/high/Main.mrn",
@@ -211,18 +211,24 @@
       "viewportHeight": 1080,
       "scrollWidth": 1920,
       "scrollHeight": 2161,
-      "visibleDialogs": 1,
+      "visibleDialogs": 0,
       "navSignature": "Quick Menu 아이디 저장 로그인 회원가입 ID / PW 찾기 나의 즐겨찾기 스크랩 M드라이브 월간퀴즈 이벤트 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 나의 즐겨찾기 스크랩 M드라이브 | 월간퀴즈 이벤트 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 AI클래스 AI 학습지 퀴즈온 모아보드 | 툴박스 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 랜덤뽑기 모둠만들기 점수판 메모 | 타이머 | 디지털 아날로그 파이 촛불 모래시계",
       "headingSignature": "아이엠티처 로그인 연동 종료 안내 | 엠티처 바로 접속 | 엠티처를 가장 빠르게 이용하는 방법 | 설치 방법 | 내 교과서 | 자주 찾는 질문 | 1:1 문의 | 서비스 안내 | 전국 지사 안내 | 카카오톡 상담 | 전화문의",
-      "buttonCount": 62,
+      "buttonCount": 57,
       "linkCount": 162,
       "fixedElementCount": 2
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "버튼 수: 62 → 57",
+        "잔여 팝업/레이어 수: 1 → 0"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-13/mteacher-high-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "jihak-middle",
@@ -232,7 +238,7 @@
     "ok": true,
     "cleanFile": "jihak-middle-full-clean.png",
     "legacyFile": "jihak-middle-full.png",
-    "currentFile": "evidence/2026-12-12/jihak-middle-full.png",
+    "currentFile": "evidence/2026-12-13/jihak-middle-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -262,7 +268,7 @@
     "ok": true,
     "cleanFile": "jihak-high-full-clean.png",
     "legacyFile": "jihak-high-full.png",
-    "currentFile": "evidence/2026-12-12/jihak-high-full.png",
+    "currentFile": "evidence/2026-12-13/jihak-high-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
