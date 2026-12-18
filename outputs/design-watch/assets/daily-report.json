@@ -1,80 +1,56 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T03:52:11.229Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T03:05:19.997Z",
   "status": "needs-review",
   "policy": "배너·썸네일·이벤트 이미지는 제외하고, UI 구조와 탐색 흐름 변화만 기록합니다.",
-  "summary": "확인할 UI 구조 변화 3건",
+  "summary": "확인할 UI 구조 변화 2건",
   "records": [
     {
-      "id": "2026-12-17-mteacher",
-      "siteId": "mteacher",
-      "pageId": "main",
-      "pageName": "메인",
-      "siteName": "엠티처 초등",
-      "date": "2026-12-17",
-      "type": "검토 필요",
-      "changeType": "자동 구조 감지",
-      "area": "UI Structure Signal",
-      "asis": "이전 기준 캡쳐의 구조 시그니처",
-      "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 115 → 110 / 링크 수: 391 → 389",
-      "evidence": {
-        "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-17/mteacher-full.png",
-        "previousFull": "./assets/evidence/2026-12-16/mteacher-full.png",
-        "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
-      },
-      "reasons": [
-        "버튼 수: 115 → 110",
-        "링크 수: 391 → 389"
-      ]
-    },
-    {
-      "id": "2026-12-17-mteacher-middle",
+      "id": "2026-12-18-mteacher-middle",
       "siteId": "mteacher-middle",
       "pageId": "main",
       "pageName": "메인",
       "siteName": "엠티처 중등",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "검토 필요",
       "changeType": "자동 구조 감지",
       "area": "UI Structure Signal",
       "asis": "이전 기준 캡쳐의 구조 시그니처",
       "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 68 → 63 / 링크 수: 162 → 161",
+      "comment": "자동 감지된 구조 신호: 버튼 수: 63 → 64 / 링크 수: 161 → 162",
       "evidence": {
         "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-17/mteacher-middle-full.png",
-        "previousFull": "./assets/evidence/2026-12-16/mteacher-middle-full.png",
+        "currentFull": "./assets/evidence/2026-12-18/mteacher-middle-full.png",
+        "previousFull": "./assets/evidence/2026-12-17/mteacher-middle-full.png",
         "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
       },
       "reasons": [
-        "버튼 수: 68 → 63",
-        "링크 수: 162 → 161"
+        "버튼 수: 63 → 64",
+        "링크 수: 161 → 162"
       ]
     },
     {
-      "id": "2026-12-17-mteacher-high",
+      "id": "2026-12-18-mteacher-high",
       "siteId": "mteacher-high",
       "pageId": "main",
       "pageName": "메인",
       "siteName": "엠티처 고등",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "type": "검토 필요",
       "changeType": "자동 구조 감지",
       "area": "UI Structure Signal",
       "asis": "이전 기준 캡쳐의 구조 시그니처",
       "tobe": "오늘 캡쳐의 구조 시그니처",
-      "comment": "자동 감지된 구조 신호: 버튼 수: 67 → 62 / 링크 수: 164 → 163",
+      "comment": "자동 감지된 구조 신호: 버튼 수: 62 → 63 / 링크 수: 163 → 164",
       "evidence": {
         "label": "오늘 감지 화면",
-        "currentFull": "./assets/evidence/2026-12-17/mteacher-high-full.png",
-        "previousFull": "./assets/evidence/2026-12-16/mteacher-high-full.png",
+        "currentFull": "./assets/evidence/2026-12-18/mteacher-high-full.png",
+        "previousFull": "./assets/evidence/2026-12-17/mteacher-high-full.png",
         "note": "자동 구조 감지 시점의 전체 캡처입니다. 이후 영역 단위 crop으로 확장할 수 있습니다."
       },
       "reasons": [
-        "버튼 수: 67 → 62",
-        "링크 수: 164 → 163"
+        "버튼 수: 62 → 63",
+        "링크 수: 163 → 164"
       ]
     }
   ],
