@@ -7,7 +7,7 @@
     "ok": true,
     "cleanFile": "vivasam-full-clean.png",
     "legacyFile": "vivasam-full.png",
-    "currentFile": "evidence/2026-12-28/vivasam-full.png",
+    "currentFile": "evidence/2026-12-29/vivasam-full.png",
     "closed": [
       "7일간 보지 않기"
     ],
@@ -20,18 +20,22 @@
       "scrollHeight": 2047,
       "visibleDialogs": 0,
       "navSignature": "교과 자료 New 평가 자료 New 문제은행 학교 자율 시간 New 에듀테크 테마관 창체 New 샘스토리 수업 연구소 쉬는 시간 비바샘터 | 교과 자료 New 평가 자료 New 문제은행 학교 자율 시간 New 에듀테크 테마관 창체 New 샘스토리 수업 연구소 쉬는 시간 비바샘터 | 교과 자료 New 평가 자료 New 문제은행 학교 자율 시간 New 에듀테크 테마관 창체 New 샘스토리 수업 연구소 쉬는 시간 비바샘터 | 전체 메뉴 한 눈에 보기전체 메뉴 닫기교과 자료1학년2학년3학년4학년5학년6학년인정평가 자료1학년2학년3학년4학년5학년6학년문제은행AI 스마트 평가출제 마법사학교 자율 시간학교 자율 시간에듀테크 테마관 22생생한교실 | 전체 메뉴 한 눈에 보기전체 메뉴 닫기교과 자료1학년2학년3학년4학년5학년6학년인정평가 자료1학년2학년3학년4학년5학년6학년문제은행AI 스마트 평가출제 마법사학교 자율 시간학교 자율 시간에듀테크 테마관 22생생한교실 | 전체 메뉴 닫기 | 교과 자료1학년2학년3학년4학년5학년6학년인정평가 자료1학년2학년3학년4학년5학년6학년문제은행AI 스마트 평가출제 마법사학교 자율 시간학교 자율 시간에듀테크 테마관 22생생한교실애플 넘버스 교과서문해력 어휘지수수학 ",
-      "headingSignature": "전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 실감형 과학관 | 비바샘 음악관 | 생생한 교실 | 문해력 어휘지수 | VR 역사 답사 | 영어 기초학력+ | 실감형 사회관",
+      "headingSignature": "전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 비바샘 음악관 | 실감형 과학관 | 생생한 교실 | 문해력 어휘지수 | 실감형 사회관 | 영어 기초학력+ | 수학 디지털 교구",
       "buttonCount": 36,
-      "linkCount": 299,
+      "linkCount": 300,
       "fixedElementCount": 3
     },
     "structure": {
-      "changed": false,
+      "changed": true,
       "reasons": [
-        "링크 수: 302 → 299"
+        "주요 제목 구조: 전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 실감형 과학관 | 비바샘 음악관 | 생생한 교실 | 문해력 어휘지수 | VR 역사 답사 | 영어 기초학력+ | 실감형 사회관 → 전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 비바샘 음악관 | 실감형 과학관 | 생생한 교실 | 문해력 어휘지수 | 실감형 사회관 | 영어 기초학력+ | 수학 디지털 교구",
+        "링크 수: 299 → 300"
       ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-29/vivasam-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "tsherpa",
@@ -59,10 +63,10 @@
     "ok": true,
     "cleanFile": "mteacher-full-clean.png",
     "legacyFile": "mteacher-full.png",
-    "currentFile": "evidence/2026-12-28/mteacher-full.png",
+    "currentFile": "evidence/2026-12-29/mteacher-full.png",
     "closed": [],
     "state": {
-      "title": "403 Forbidden",
+      "title": "해외 접속 제한 | Access Restricted",
       "href": "https://e.m-teacher.co.kr/pages/ele/Main.mrn",
       "viewportWidth": 1920,
       "viewportHeight": 1080,
@@ -70,16 +74,22 @@
       "scrollHeight": 1080,
       "visibleDialogs": 0,
       "navSignature": "",
-      "headingSignature": "403 Forbidden",
+      "headingSignature": "해외에서는 접속할 수 없습니다 | Not available outside South Korea",
       "buttonCount": 0,
-      "linkCount": 0,
+      "linkCount": 4,
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
+        "링크 수: 0 → 4"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-29/mteacher-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "jihak",
@@ -89,7 +99,7 @@
     "ok": true,
     "cleanFile": "jihak-full-clean.png",
     "legacyFile": "jihak-full.png",
-    "currentFile": "evidence/2026-12-28/jihak-full.png",
+    "currentFile": "evidence/2026-12-29/jihak-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -107,9 +117,7 @@
     },
     "structure": {
       "changed": false,
-      "reasons": [
-        "링크 수: 191 → 189"
-      ]
+      "reasons": []
     },
     "evidence": null
   },
@@ -121,7 +129,7 @@
     "ok": true,
     "cleanFile": "vivasam-secondary-full-clean.png",
     "legacyFile": "vivasam-secondary-full.png",
-    "currentFile": "evidence/2026-12-28/vivasam-secondary-full.png",
+    "currentFile": "evidence/2026-12-29/vivasam-secondary-full.png",
     "closed": [
       "7일간 보지 않기"
     ],
@@ -136,13 +144,13 @@
       "navSignature": "설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 로그인 문제은행 비상교재 자료실 샘퀴즈 샘보드 온리원 추천강의 비상 전자도서관 내 교과서 내 자료 최근 본 자료 내 수업함 스마트 수업도구 판서 타이머 주목 시키기 홍보 배너",
       "headingSignature": "비바샘 | 한 해의 끝자락, 마지막 수업까지 함께 | 중학교 과학 선생님이 가장 많이 찾은 자료 주간 TOP5 | 선생님을 위한 추천 연수 | 공지사항 | 비바샘 설문조사 | 교사문화 프로그램 (후기) | 내 교과서 | 스마트 수업도구",
       "buttonCount": 26,
-      "linkCount": 186,
+      "linkCount": 187,
       "fixedElementCount": 3
     },
     "structure": {
       "changed": false,
       "reasons": [
-        "링크 수: 189 → 186"
+        "링크 수: 186 → 187"
       ]
     },
     "evidence": null
@@ -164,10 +172,10 @@
     "ok": true,
     "cleanFile": "mteacher-middle-full-clean.png",
     "legacyFile": "mteacher-middle-full.png",
-    "currentFile": "evidence/2026-12-28/mteacher-middle-full.png",
+    "currentFile": "evidence/2026-12-29/mteacher-middle-full.png",
     "closed": [],
     "state": {
-      "title": "403 Forbidden",
+      "title": "해외 접속 제한 | Access Restricted",
       "href": "https://m.m-teacher.co.kr/pages/mid/Main.mrn",
       "viewportWidth": 1920,
       "viewportHeight": 1080,
@@ -175,16 +183,22 @@
       "scrollHeight": 1080,
       "visibleDialogs": 0,
       "navSignature": "",
-      "headingSignature": "403 Forbidden",
+      "headingSignature": "해외에서는 접속할 수 없습니다 | Not available outside South Korea",
       "buttonCount": 0,
-      "linkCount": 0,
+      "linkCount": 4,
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
+        "링크 수: 0 → 4"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-29/mteacher-middle-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "mteacher-high",
@@ -194,10 +208,10 @@
     "ok": true,
     "cleanFile": "mteacher-high-full-clean.png",
     "legacyFile": "mteacher-high-full.png",
-    "currentFile": "evidence/2026-12-28/mteacher-high-full.png",
+    "currentFile": "evidence/2026-12-29/mteacher-high-full.png",
     "closed": [],
     "state": {
-      "title": "403 Forbidden",
+      "title": "해외 접속 제한 | Access Restricted",
       "href": "https://h.m-teacher.co.kr/pages/high/Main.mrn",
       "viewportWidth": 1920,
       "viewportHeight": 1080,
@@ -205,16 +219,22 @@
       "scrollHeight": 1080,
       "visibleDialogs": 0,
       "navSignature": "",
-      "headingSignature": "403 Forbidden",
+      "headingSignature": "해외에서는 접속할 수 없습니다 | Not available outside South Korea",
       "buttonCount": 0,
-      "linkCount": 0,
+      "linkCount": 4,
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
+        "링크 수: 0 → 4"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-29/mteacher-high-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "jihak-middle",
@@ -224,7 +244,7 @@
     "ok": true,
     "cleanFile": "jihak-middle-full-clean.png",
     "legacyFile": "jihak-middle-full.png",
-    "currentFile": "evidence/2026-12-28/jihak-middle-full.png",
+    "currentFile": "evidence/2026-12-29/jihak-middle-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -254,7 +274,7 @@
     "ok": true,
     "cleanFile": "jihak-high-full-clean.png",
     "legacyFile": "jihak-high-full.png",
-    "currentFile": "evidence/2026-12-28/jihak-high-full.png",
+    "currentFile": "evidence/2026-12-29/jihak-high-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
