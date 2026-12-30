@@ -7,7 +7,7 @@
     "ok": true,
     "cleanFile": "vivasam-full-clean.png",
     "legacyFile": "vivasam-full.png",
-    "currentFile": "evidence/2026-12-29/vivasam-full.png",
+    "currentFile": "evidence/2026-12-30/vivasam-full.png",
     "closed": [
       "7일간 보지 않기"
     ],
@@ -26,16 +26,10 @@
       "fixedElementCount": 3
     },
     "structure": {
-      "changed": true,
-      "reasons": [
-        "주요 제목 구조: 전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 실감형 과학관 | 비바샘 음악관 | 생생한 교실 | 문해력 어휘지수 | VR 역사 답사 | 영어 기초학력+ | 실감형 사회관 → 전체 메뉴 한 눈에 보기 | 우리 반 클래스 | 요즘 교실에 딱 맞는 수업 픽 | 놓치면 아쉬운 비바샘 소식 | 배움이 즐거워지는 체험 플레이 | 비바샘 음악관 | 실감형 과학관 | 생생한 교실 | 문해력 어휘지수 | 실감형 사회관 | 영어 기초학력+ | 수학 디지털 교구",
-        "링크 수: 299 → 300"
-      ]
+      "changed": false,
+      "reasons": []
     },
-    "evidence": {
-      "currentFull": "evidence/2026-12-29/vivasam-full.png",
-      "previousFull": ""
-    }
+    "evidence": null
   },
   {
     "id": "tsherpa",
@@ -63,7 +57,7 @@
     "ok": true,
     "cleanFile": "mteacher-full-clean.png",
     "legacyFile": "mteacher-full.png",
-    "currentFile": "evidence/2026-12-29/mteacher-full.png",
+    "currentFile": "evidence/2026-12-30/mteacher-full.png",
     "closed": [],
     "state": {
       "title": "해외 접속 제한 | Access Restricted",
@@ -80,16 +74,10 @@
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": true,
-      "reasons": [
-        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
-        "링크 수: 0 → 4"
-      ]
+      "changed": false,
+      "reasons": []
     },
-    "evidence": {
-      "currentFull": "evidence/2026-12-29/mteacher-full.png",
-      "previousFull": ""
-    }
+    "evidence": null
   },
   {
     "id": "jihak",
@@ -99,7 +87,7 @@
     "ok": true,
     "cleanFile": "jihak-full-clean.png",
     "legacyFile": "jihak-full.png",
-    "currentFile": "evidence/2026-12-29/jihak-full.png",
+    "currentFile": "evidence/2026-12-30/jihak-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -109,17 +97,23 @@
       "scrollWidth": 1920,
       "scrollHeight": 4049,
       "visibleDialogs": 0,
-      "navSignature": "초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 1월 1일 설 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영",
+      "navSignature": "초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 1월 1일 [도안 활동] 설 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영",
       "headingSignature": "Quick Menu | Quick Menu | 공지사항 | 당첨자 발표 | 신중하게 골랐어요! | 특화자료실 | 이번 달 많이 찾은 자료 TOP3 | 신규 자료 NEW | 티솔루션 협업 자료 | NEW 초등 독서평설",
       "buttonCount": 16,
-      "linkCount": 189,
+      "linkCount": 188,
       "fixedElementCount": 3
     },
     "structure": {
-      "changed": false,
-      "reasons": []
+      "changed": true,
+      "reasons": [
+        "상단 탐색 구조: 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 1월 1일 설 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 → 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 1월 1일 [도안 활동] 설 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 | 초등 중학 고등 티솔루션 바로 접속 교과서 홍보관 AI 디지털 교육자료 로그인 나의 교실 1:1 문의 내역 이벤트 고객센터 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영 | 교과활동 평가자료 창의적 체험활동 학교 자율시간 게임 활동 수업 기초학력·아침활동 학급운영",
+        "링크 수: 189 → 188"
+      ]
     },
-    "evidence": null
+    "evidence": {
+      "currentFull": "evidence/2026-12-30/jihak-full.png",
+      "previousFull": ""
+    }
   },
   {
     "id": "vivasam-secondary",
@@ -129,7 +123,7 @@
     "ok": true,
     "cleanFile": "vivasam-secondary-full-clean.png",
     "legacyFile": "vivasam-secondary-full.png",
-    "currentFile": "evidence/2026-12-29/vivasam-secondary-full.png",
+    "currentFile": "evidence/2026-12-30/vivasam-secondary-full.png",
     "closed": [
       "7일간 보지 않기"
     ],
@@ -144,13 +138,13 @@
       "navSignature": "설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | 설정 로그인 후 내 교과 바로가기를 설정하고 수업 자료를 빠르게 확인하세요. 내 교과 | NEW 22 개정 교과서 자료 문제은행 NEW 진로진학 창체 · 수업연구 에듀테크 테마관 비바샘터 | 로그인 문제은행 비상교재 자료실 샘퀴즈 샘보드 온리원 추천강의 비상 전자도서관 내 교과서 내 자료 최근 본 자료 내 수업함 스마트 수업도구 판서 타이머 주목 시키기 홍보 배너",
       "headingSignature": "비바샘 | 한 해의 끝자락, 마지막 수업까지 함께 | 중학교 과학 선생님이 가장 많이 찾은 자료 주간 TOP5 | 선생님을 위한 추천 연수 | 공지사항 | 비바샘 설문조사 | 교사문화 프로그램 (후기) | 내 교과서 | 스마트 수업도구",
       "buttonCount": 26,
-      "linkCount": 187,
+      "linkCount": 185,
       "fixedElementCount": 3
     },
     "structure": {
       "changed": false,
       "reasons": [
-        "링크 수: 186 → 187"
+        "링크 수: 187 → 185"
       ]
     },
     "evidence": null
@@ -172,7 +166,7 @@
     "ok": true,
     "cleanFile": "mteacher-middle-full-clean.png",
     "legacyFile": "mteacher-middle-full.png",
-    "currentFile": "evidence/2026-12-29/mteacher-middle-full.png",
+    "currentFile": "evidence/2026-12-30/mteacher-middle-full.png",
     "closed": [],
     "state": {
       "title": "해외 접속 제한 | Access Restricted",
@@ -189,16 +183,10 @@
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": true,
-      "reasons": [
-        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
-        "링크 수: 0 → 4"
-      ]
+      "changed": false,
+      "reasons": []
     },
-    "evidence": {
-      "currentFull": "evidence/2026-12-29/mteacher-middle-full.png",
-      "previousFull": ""
-    }
+    "evidence": null
   },
   {
     "id": "mteacher-high",
@@ -208,7 +196,7 @@
     "ok": true,
     "cleanFile": "mteacher-high-full-clean.png",
     "legacyFile": "mteacher-high-full.png",
-    "currentFile": "evidence/2026-12-29/mteacher-high-full.png",
+    "currentFile": "evidence/2026-12-30/mteacher-high-full.png",
     "closed": [],
     "state": {
       "title": "해외 접속 제한 | Access Restricted",
@@ -225,16 +213,10 @@
       "fixedElementCount": 0
     },
     "structure": {
-      "changed": true,
-      "reasons": [
-        "주요 제목 구조: 403 Forbidden → 해외에서는 접속할 수 없습니다 | Not available outside South Korea",
-        "링크 수: 0 → 4"
-      ]
+      "changed": false,
+      "reasons": []
     },
-    "evidence": {
-      "currentFull": "evidence/2026-12-29/mteacher-high-full.png",
-      "previousFull": ""
-    }
+    "evidence": null
   },
   {
     "id": "jihak-middle",
@@ -244,7 +226,7 @@
     "ok": true,
     "cleanFile": "jihak-middle-full-clean.png",
     "legacyFile": "jihak-middle-full.png",
-    "currentFile": "evidence/2026-12-29/jihak-middle-full.png",
+    "currentFile": "evidence/2026-12-30/jihak-middle-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
@@ -274,7 +256,7 @@
     "ok": true,
     "cleanFile": "jihak-high-full-clean.png",
     "legacyFile": "jihak-high-full.png",
-    "currentFile": "evidence/2026-12-29/jihak-high-full.png",
+    "currentFile": "evidence/2026-12-30/jihak-high-full.png",
     "closed": [],
     "state": {
       "title": "지학사 수업지원플랫폼｜티솔루션",
